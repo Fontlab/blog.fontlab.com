@@ -21,7 +21,7 @@ dependencies = [
     "mkdocs-rss-plugin>=1.17",
     "properdocs>=1.6.7",
     "mkdocs-materialx>=10.1.4",
-    "flowmark>=0.6.5",
+    "flowmark>=0.8.0",
     "mkdocs-glightbox>=0.5",
     "pillow>=11.0",
 ]

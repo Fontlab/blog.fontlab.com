@@ -66,3 +66,17 @@ def test_restore_fl_help_cta_attributes_joins_split_attribute_list() -> None:
             "[Read more →](https://help.fontlab.com/fontlab/8/tutorials/intro/){ .fl-help-cta }",
         ]
     )
+
+
+def test_flowmark_keeps_paragraph_attr_list_on_its_own_line(tmp_path: Path) -> None:
+    """Flowmark <0.8 joined `{ .cls }` onto the paragraph, breaking attr_list."""
+    import subprocess
+
+    md = tmp_path / "post.md"
+    md.write_text("Sale only until 31 December\n{ .text-4xl .font-bold }\n\nNext\n", encoding="utf-8")
+    subprocess.run(
+        ["flowmark", "--inplace", "--nobackup", "--semantic", "--cleanups",
+         "--smartquotes", "--ellipses", "--width", "0", str(md)],
+        check=True,
+    )
+    assert "December\n{ .text-4xl .font-bold }\n" in md.read_text(encoding="utf-8")

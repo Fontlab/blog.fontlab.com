@@ -1,4 +1,4 @@
-**[FontLab 9](https://www.fontlab.com/font-editor/fontlab/whats-new/) for Mac and Windows is now available. Revolutionary stem editing. Ultrasmooth tangents. Curved interpolation. Bracket layers. Optical oblique. Neural spacing & kerning. Visual features. AI, MCP & UI in 19 languages. [Buy lifetime:](https://fontlab.onfastspring.com/fontlab9) $399 (SALE ends on 31 December 2026, later: ~~$499~~. [Upgrade from FontLab:](https://pass.fontlab.com/upgrade/fl9) $149, $49 or free!**
+**[FontLab 9](https://www.fontlab.com/font-editor/fontlab/whats-new/) for Mac and Windows is now available. Revolutionary stem editing. Ultrasmooth tangents. Non-straight interpolation. Bracket layers. Optical oblique. Neural spacing & kerning. Visual features. AI, MCP & UI in 19 languages.**
 
 Ask **Aidus**, FontLab’s built-in assistant powered by a large language model of your choice, anything: ask it about the app, about the current font. Ask it to build Font window filters, to write simple Python scripts, to write proof texts. Create a new glyph with Aidus using context-aware image generation.
 
@@ -10,7 +10,7 @@ Ensure perfect G2-smoothness with **Genius** Tangent nodes when a line segment t
 
 Turn on **Quick Preview on drag** and focus on the shape whenenver you drag: all the distractions disappear. Turn all snapping on and off at once with **Enable Snapping**. Repeat the last command on a different glyph or layer with **Repeat**.
 
-Interpolate along curves with the **Sigma tool**. Switch construction partway along the axis with **bracket layers**. Slant glyphs with **Make oblique** action that performs automatic optical adjustment.
+Interpolate along non-straight paths with the **Sigma tool**. Switch construction partway along the axis with **bracket layers**. Slant glyphs with **Make oblique** action that performs automatic optical adjustment.
 
 Kern existing and planned pairs in the new **Superkerning** panel. Use one set of kerning classes in all masters. **Auto Space** and **Auto Kern** with new neural algorithms. Preview multiple font sizes, masters, instances in the new **Notepad** panel; build and edit specimens, and export then to PDF.
 
@@ -54,7 +54,7 @@ Tension expresses a curve handle’s length as a proportion of its full extensio
 
 A pair of good masters doesn’t always produce the shapes you want in between. A counter can close too quickly on its way to a heavier weight, or a join can gain more weight than the surrounding strokes.
 
-The new **Sigma tool** lets you adjust how corresponding points move between compatible masters. Instead of following straight paths, selected points can follow quadratic or cubic trajectories that you shape yourself. The positions in the source masters stay unchanged, so you work on the transition without redrawing its endpoints. Variable fonts exported with Sigma use non-linear interpolation. Sigma variable export is experimental, with restrictions on combining Sigma and bracket switching in affected glyphs.
+The new **Sigma tool** lets you adjust how corresponding points move between compatible masters. Instead of following straight paths, selected points can follow polyline, quadratic or cubic trajectories that you shape yourself. The positions in the source masters stay unchanged, so you work on the transition without redrawing its endpoints. Variable fonts exported with Sigma use non-straight interpolation. Sigma variable export is experimental, with restrictions on combining Sigma and bracket switching in affected glyphs.
 
 ## Switch construction with bracket layers
 
