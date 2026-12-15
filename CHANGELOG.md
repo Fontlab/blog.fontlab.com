@@ -2,6 +2,14 @@
 
 # Changelog
 
+## 2026-12-15 — Pinned build plugins
+
+- Pinned include-markdown 7.2.2, llmstxt 0.5.0, glightbox 0.5.2, rss-plugin 1.19.0
+  and pymdown-extensions 10.21.2 in `mkdocs/build.sh` to the versions in `uv.lock`,
+  so a new plugin release cannot break a CI deploy. Salvaged from the reverted
+  fly-january branch; nothing else on it was independent of that theme.
+  Strict scratch build passes.
+
 ## 2026-11-05 — Local publishing repair
 
 - Configured this checkout to merge on pull and reconciled divergent `main`
