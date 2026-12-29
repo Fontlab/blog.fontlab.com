@@ -5,6 +5,7 @@
 ## 2026-12-28 — FontLab 9.2 article
 
 - Added the 9.2 walkthrough with twenty captioned Cloudinary screencasts.
+- Removed the closing note on skeletons and the build-specific release note.
 
 ## 2026-12-15 — Pinned build plugins
 

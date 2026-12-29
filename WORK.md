@@ -8,6 +8,7 @@
 - The twenty inline clips use versioned Cloudinary URLs, local posters, transcripts
   and a player loaded only by this post. Playback controls sit below the captions.
 - Updated source counts for the December sale and the FontLab 9.2 article.
+- Trimmed the closing sections and kept the product and manual links.
 
 ## 2026-11-05 — Publish pull repair
 
