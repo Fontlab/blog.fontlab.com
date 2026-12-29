@@ -2,6 +2,13 @@
 
 # Work — blog.fontlab.com
 
+## 2026-12-28 — FontLab 9.2 article
+
+- Added `src_docs/md/posts/2026-12-28-fontlab-9-2.md` at `/2026/12/28/fontlab-9-2/`.
+- The twenty inline clips use versioned Cloudinary URLs, local posters, transcripts
+  and a player loaded only by this post. Playback controls sit below the captions.
+- Updated source counts for the December sale and the FontLab 9.2 article.
+
 ## 2026-11-05 — Publish pull repair
 
 - Set repository-local `pull.rebase=false` so gitnextver's pull merges divergent

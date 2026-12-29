@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 2026-12-28 — FontLab 9.2 article
+
+- Added the 9.2 walkthrough with twenty captioned Cloudinary screencasts.
+
 ## 2026-12-15 — Pinned build plugins
 
 - Pinned include-markdown 7.2.2, llmstxt 0.5.0, glightbox 0.5.2, rss-plugin 1.19.0
