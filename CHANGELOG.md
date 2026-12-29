@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 2026-12-29 — FontLab 9.2 screencasts
+
+- Updated the 20 inline clips, their transcripts, durations and download links.
+- Replayed width on the o and weight on the n. The kerning demo follows a single WA edit through to VA in LAVA.
+
 ## 2026-12-28 — FontLab 9.2 article
 
 - Added the 9.2 walkthrough with twenty captioned Cloudinary screencasts.
