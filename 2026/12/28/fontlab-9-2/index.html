@@ -1,0 +1,1945 @@
+<!-- this_file: mkdocs/mk-fontlab/main.html --><!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="News, technical writing, and updates from FontLab.">
+      
+      
+        <meta name="author" content="Fontlab Ltd.">
+      
+      
+        <link rel="canonical" href="https://blog.fontlab.com/2026/12/28/fontlab-9-2/">
+      
+      
+        <link rel="prev" href="../../15/fontlab-9-sale/">
+      
+      
+      
+        
+      
+      
+        <link rel="alternate" type="application/rss+xml" title="RSS feed" href="../../../../feed_rss_created.xml">
+        <link rel="alternate" type="application/rss+xml" title="RSS feed of updated content" href="../../../../feed_rss_updated.xml">
+      
+      
+        
+        
+        
+          <link rel="icon" href="../../../../assets/images/favicon.png">
+        
+      
+      <meta name="generator" content="mkdocs-ProperDocs 1.6.7, mkdocs-materialx-10.1.3">
+    
+    
+      
+        <title>What’s new in FontLab 9.2 - FontLab Blog</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.dc9e9c2a.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.d7242098.min.css">
+      
+    
+    
+
+    
+
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="https://i.fontlab.com/fltheme26/1.0.0/components.css">
+    
+      <link rel="stylesheet" href="https://i.fontlab.com/fltheme26/1.0.0/theme.css">
+    
+      <link rel="stylesheet" href="https://use.typekit.net/gav0zux.css">
+    
+      <link rel="stylesheet" href="https://i.fontlab.com/fltheme26/1.0.0/chrome/fontlab.css">
+    
+      <link rel="stylesheet" href="../../../../css/extra.css">
+    
+    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-5WNRV8Z7');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Tailwind CSS (Play CDN) for utility classes in post Markdown via attr_list.
+       Preflight is OFF so Tailwind's base reset cannot clobber the MaterialX theme;
+       we only want the utility layer (grid, flex, gap, rounded, shadow, aspect, …). -->
+  <script data-cfasync="false" src="https://cdn.tailwindcss.com"></script>
+  <script data-cfasync="false">
+    tailwind.config = {
+      corePlugins: { preflight: false },
+      important: '.md-typeset'
+    };
+  </script>
+
+  <!-- Partner-site typography: Outfit body/headings, Bricolage display, Crimson quotes. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&amp;family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&amp;family=Crimson+Pro:ital,wght@0,200..900;1,200..900&amp;display=swap" rel="stylesheet">
+
+  <!-- MaterialX layout tweaks: <fontlab-menu> is the only top bar. -->
+  <style>
+    /* Kill the MaterialX copyright footer; <fontlab-footer> is the only footer. */
+    .md-footer { display: none !important; }
+
+    /* Sub-pages: narrow column + proper typography scale. */
+    .md-main__inner,
+    .md-content {
+      min-width: 0 !important;
+    }
+    .md-content__inner.md-typeset {
+      box-sizing: border-box !important;
+      width: 100% !important;
+      max-width: 860px !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+      padding: 1rem 1.5rem 3rem !important;
+    }
+    .md-content__inner.md-typeset img {
+      height: auto;
+      max-width: 100%;
+    }
+    .md-main__inner { margin-top: 0 !important; }
+    @media (max-width: 700px) {
+      .md-content__inner.md-typeset {
+        padding: 1rem 1rem 3rem !important;
+      }
+    }
+  </style>
+
+  <!-- RSS / JSON Feed autodiscovery (mkdocs-rss-plugin). -->
+  <link rel="alternate" type="application/rss+xml" title="FontLab Blog (RSS, by creation date)" href="../../../../feed_rss_created.xml">
+  <link rel="alternate" type="application/rss+xml" title="FontLab Blog (RSS, by update date)" href="../../../../feed_rss_updated.xml">
+  <link rel="alternate" type="application/feed+json" title="FontLab Blog (JSON Feed, by creation date)" href="../../../../feed_json_created.json">
+  <link rel="alternate" type="application/feed+json" title="FontLab Blog (JSON Feed, by update date)" href="../../../../feed_json_updated.json">
+
+  <!-- FontLab menu/footer loader -->
+  <script src="https://i.fontlab.com/menu/fontlab.js" defer=""></script>
+
+  <!-- Configure <fontlab-menu>: no local nav items for blog; search from 'blog'. -->
+  <script>
+  (function () {
+    function apply() {
+      var el = document.querySelector('fontlab-menu');
+      if (!el) return;
+      el.config = { localMenu: [], search: { from: 'blog' } };
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', apply);
+    } else { apply(); }
+  })();
+  </script>
+
+  <link href="../../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+        </style></head>
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="red" data-mx-topbar="glass">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="toc" type="checkbox" id="__toc" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__toc"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#from-stems-to-skeletons" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5WNRV8Z7" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <fontlab-menu mode="dark" site-label="Blog" site-url="https://blog.fontlab.com/"></fontlab-menu>
+  
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="https://blog.fontlab.com/" title="FontLab Blog" class="md-header__button md-logo" aria-label="FontLab Blog" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            FontLab Blog
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              What’s new in FontLab 9.2
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="red" aria-hidden="true" type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.25 2a8.25 8.25 0 0 1 6.34 13.53l5.69 5.69a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215l-5.69-5.69A8.25 8.25 0 1 1 10.25 2M3.5 10.25a6.75 6.75 0 1 0 13.5 0 6.75 6.75 0 0 0-13.5 0"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.25 2a8.25 8.25 0 0 1 6.34 13.53l5.69 5.69a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215l-5.69-5.69A8.25 8.25 0 1 1 10.25 2M3.5 10.25a6.75 6.75 0 1 0 13.5 0 6.75 6.75 0 0 0-13.5 0"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+
+    <div class="md-container" data-md-component="container">
+      
+  
+
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden="">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="https://blog.fontlab.com/" title="FontLab Blog" class="md-nav__button md-logo" aria-label="FontLab Blog" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    FontLab Blog
+  </label>
+  
+  <ul class="md-nav__list">
+    
+      
+      
+  
+  
+    
+  
+  
+    
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      <a href="../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Archive
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Archive
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2026/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2025
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2024/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2024
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2023/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2023
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2022/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2022
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2021/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2021
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2020/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2020
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2019/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2019
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2018/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2018
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2017/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2017
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2016/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2016
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2015/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2015
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2014/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2014
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2013/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2013
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2005/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2005
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topics
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Topics
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../topic/fontlab/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FontLab
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../topic/fontlab-pad/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FontLab Pad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../topic/transtype/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TransType
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../topic/vexy-lines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vexy Lines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../topic/adam/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Adam Twardoch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../topic/typetool/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TypeTool
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../topic/fontographer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fontographer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="Contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc">
+      
+        <li class="md-nav__item">
+  <a href="#from-stems-to-skeletons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        From stems to skeletons
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-narrow-can-you-make-an-n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How narrow can you make an n?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#from-regular-to-bold-condensed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        From Regular to Bold Condensed
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#beyond-the-weights-youve-drawn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Beyond the weights you’ve drawn
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Beyond the weights you’ve drawn">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-diagonals-in-a-and-n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The diagonals in A and N
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#back-to-the-serifs-in-wonder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Back to the serifs in Wonder
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#small-caps-for-chapter-two" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Small caps for Chapter Two
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Small caps for Chapter Two">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#subscripts-superscripts-and-fractions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Subscripts, superscripts and fractions
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#filling-gaps-in-the-kerning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Filling gaps in the kerning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-a-comma-can-tell-you-about-a-period" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What a comma can tell you about a period
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="What a comma can tell you about a period">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#following-a-change-from-awake-to-lava" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Following a change from AWAKE to LAVA
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#when-av-opens-up-between-masters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        When AV opens up between masters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#two-ligatures-in-one-word" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Two ligatures in one word
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#one-class-two-rules-and-a-comment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        One class, two rules and a comment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#where-does-the-accent-go-on-an-l" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where does the accent go on an L?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#a-separate-mask-for-each-master" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A separate mask for each master
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-do-you-draw-a-blur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How do you draw a blur?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How do you draw a blur?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-second-color-for-the-sides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A second color for the sides
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#a-few-more-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A few more changes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+  <div class="md-content md-content--post" data-md-component="content">
+    <div class="md-sidebar md-sidebar--post" data-md-component="sidebar" data-md-type="navigation">
+      <div class="md-sidebar__scrollwrap">
+        <div class="md-sidebar__inner md-post">
+          <nav class="md-nav md-nav--primary">
+            <div class="md-post__back">
+              <div class="md-nav__title md-nav__container">
+                <a href="../../../.." class="md-nav__link">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+                  <span class="md-ellipsis">
+                    Back to index
+                  </span>
+                </a>
+              </div>
+            </div>
+            
+              <div class="md-post__authors md-typeset">
+                
+                  <div class="md-profile md-post__profile">
+                    <span class="md-author md-author--long">
+                      <img src="/media/authors/fontlab.png" alt="FontLab">
+                    </span>
+                    <span class="md-profile__description">
+                      <strong>
+                        
+                          <a href="../../../../topic/fontlab/">FontLab</a>
+                        
+                      </strong>
+                      <br>
+                      Font editor posts, tutorials, releases, and type-making notes
+                    </span>
+                  </div>
+                
+              </div>
+            
+            <ul class="md-post__meta md-nav__list">
+              <li class="md-nav__item md-nav__item--section">
+                <div class="md-post__title">
+                  <span class="md-ellipsis">
+                    Metadata
+                  </span>
+                </div>
+                <nav class="md-nav">
+                  <ul class="md-nav__list">
+                    <li class="md-nav__item">
+                      <div class="md-nav__link">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 19H5V8h14m-3-7v2H8V1H6v2H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-1V1m-1 11h-5v5h5z"></path></svg>
+                        <time datetime="2026-12-28 00:00:00+00:00" class="md-ellipsis">December 28, 2026</time>
+                      </div>
+                    </li>
+                    
+                    
+                    
+                      
+                      <li class="md-nav__item">
+                        <div class="md-nav__link">
+                          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20a8 8 0 0 0 8-8 8 8 0 0 0-8-8 8 8 0 0 0-8 8 8 8 0 0 0 8 8m0-18a10 10 0 0 1 10 10 10 10 0 0 1-10 10C6.47 22 2 17.5 2 12A10 10 0 0 1 12 2m.5 5v5.25l4.5 2.67-.75 1.23L11 13V7z"></path></svg>
+                          <span class="md-ellipsis">
+                            
+                              15 min read
+                            
+                          </span>
+                        </div>
+                      </li>
+                    
+                  </ul>
+                </nav>
+              </li>
+            </ul>
+            
+          </nav>
+          
+        </div>
+      </div>
+    </div>
+    <article class="md-content__inner md-typeset">
+      
+        
+
+  <h1>What’s new in FontLab 9.2</h1>
+
+<p><img alt="The n, d and r in Wonder share a serif" class="illu-thumb illu-front" src="../../../../media/fontlab-9-2/corner-serifs.jpg"></p>
+<p>I’ve been thinking for some time about how little a font editor knows about the letters we draw in it.</p>
+<p>Suppose I’m making a Bold Condensed. As I make the letters heavier and narrower, I’ll probably want to shorten the serifs as well. On the <em>n</em> in <em>Wonder</em>, I’d move the tip of the serif a little closer to the stem and leave the curve of the bracket alone.</p>
+<p>I can see at a glance which points to move. How would FontLab know? The stem, the bracket and the serif are all part of the same contour.</p>
+<!-- more -->
+
+<div class="fl92-assets">
+<link rel="stylesheet" href="/css/fl92-players.css">
+<script defer="" src="/js/fl92-players.js"></script>
+</div>
+
+<h2 id="from-stems-to-skeletons">From stems to skeletons<a class="headerlink" href="#from-stems-to-skeletons" title="Permanent link">¶</a></h2>
+<p>We took a first step in this direction with the <strong>Stem</strong> tool in FontLab 9. When you select a stem, FontLab identifies its two edges and measures the distance between them.</p>
+<p>Imagine measuring a stroke at intervals along its length. Join the midpoints of those measurements and you’ll trace the path of the stroke. Keep the measurements themselves and you’ll also know how its thickness varies.</p>
+<p>Try that on the left stem of the <em>n</em>, working your way down. By the time you reach the baseline, you’re measuring across the entire foot of the letter. To tell how thick the stem is and how far the serif projects on either side, you need to know where the two strokes join.</p>
+<p>In <strong>FontLab 9.2</strong> we can recover that information from the outline. The paths of the strokes, their thicknesses and the way they join form an editable skeleton of the glyph. We call it <strong>Bones</strong>.</p>
+<p>When I shorten the serif, FontLab uses the skeleton to work out which points of my original outline to move and by how much. There’s no need to reconstruct the letter from strokes.</p>
+<div class="fl92-clip" id="clip-bones" data-duration="30.5">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Find the centerlines of n and o" poster="/media/fontlab-9-2/bones.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558206/blog/video/fontlab-9-2-bones-cc63aea038.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>Choose Tools › Bones › Create Bones. Each line follows the middle of a stroke. In Change width, choose Bones. Change width with Vertical stem at 100%. The o keeps its weight as it narrows. In Change weight, try lighter, then heavier. Watch the shoulder of the n fill out.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558206/blog/video/fontlab-9-2-bones-cc63aea038.mp4" aria-label="Open MP4 — Find the centerlines of n and o">MP4 · 464 KB</a>
+  </div>
+</div>
+
+<p>FontLab finds the skeleton automatically when you change width or weight. To inspect it yourself, select a glyph in the Font window and choose <strong>Tools &gt; Bones &gt; Create Bones</strong>. In the Glyph window, switch between <strong>Body</strong> and <strong>Bones</strong> to compare the outline with its skeleton.</p>
+<p>If FontLab has treated a serif as part of the stem, choose <strong>Edit Bones</strong> and mark that path as a serif. You can also move nodes and adjust stroke widths. Editing the skeleton leaves the outline intact. The next Action that uses Bones will take your corrections into account.</p>
+<h2 id="how-narrow-can-you-make-an-n">How narrow can you make an n?<a class="headerlink" href="#how-narrow-can-you-make-an-n" title="Permanent link">¶</a></h2>
+<p>I like to try this on <em>noon</em>. With the two round letters side by side, it’s easy to see when the middle of the word starts to look too dark.</p>
+<p>Open <strong>Actions</strong>, set <strong>Glyphs</strong> to <strong>Text</strong> and type <em>noon</em>. Under <strong>Adjust</strong>, choose <strong>Change width</strong> and select <strong>Bones</strong>. Leave <strong>Vertical stem</strong> checked at 100% and bring the width down to 80%. Watch how the stems of the <em>n</em> move closer together while keeping their thickness.</p>
+<div class="fl92-clip" id="clip-narrow-noon" data-duration="17.55">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Narrow noon without thinning the stems" poster="/media/fontlab-9-2/narrow-noon.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558205/blog/video/fontlab-9-2-narrow-noon-677a51d6f9.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>Set Glyphs to Text and type “noon”. Choose Adjust › Change width. Leave Vertical stem at 100%. Watch the two o’s as I narrow the word to 80%. Four letters, but only two glyphs to change.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558205/blog/video/fontlab-9-2-narrow-noon-677a51d6f9.mp4" aria-label="Open MP4 — Narrow noon without thinning the stems">MP4 · 208 KB</a>
+  </div>
+</div>
+
+<p>FontLab previews all four letters and changes each glyph just once. You can paste a longer sample or mix in glyph names such as <code>/n.alt</code>. With Aidus active, type <code>?</code> for <strong>Smart Content</strong>.</p>
+<h2 id="from-regular-to-bold-condensed">From Regular to Bold Condensed<a class="headerlink" href="#from-regular-to-bold-condensed" title="Permanent link">¶</a></h2>
+<p>To try the same idea on a whole font, start with a single Regular master and choose <strong>Font &gt; Add Variation…</strong>. Select <strong>Generate with Bones</strong> and type <em>Bold</em>. The preview gets heavier. Add <em>Condensed</em> to the name and the letters get narrower as well.</p>
+<div class="fl92-clip" id="clip-bold-condensed" data-duration="18.55">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Add a Bold Condensed master" poster="/media/fontlab-9-2/bold-condensed.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558205/blog/video/fontlab-9-2-bold-condensed-22a54274a5.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>In Add Variation, choose Generate with Bones. Type “Bold” and watch the preview. Add “Condensed” to the name. I’ll add the two missing axes here. Both changes came from the same Regular.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558205/blog/video/fontlab-9-2-bold-condensed-22a54274a5.mp4" aria-label="Open MP4 — Add a Bold Condensed master">MP4 · 244 KB</a>
+  </div>
+</div>
+
+<p>You can add the missing axes in the same dialog. For a Light, select Regular again in <strong>Layers &amp; Masters</strong>. Each new master starts from the one you’ve selected.</p>
+<h2 id="beyond-the-weights-youve-drawn">Beyond the weights you’ve drawn<a class="headerlink" href="#beyond-the-weights-youve-drawn" title="Permanent link">¶</a></h2>
+<p>The copy of Lato in this example has two masters, Regular (400) and Bold (700). For the label <em>Wildflower Honey</em>, I’d like <em>Wildflower</em> lighter than Regular and <em>Honey</em> heavier than Bold.</p>
+<p>In <strong>Actions &gt; Adjust &gt; Change weight</strong>, choose <strong>Axial &amp; Bones</strong>. At the <strong>Axial</strong> end of the <strong>Method mix</strong> slider, FontLab interpolates between the two masters. Ask for a weight outside that range and it extrapolates, following the changes you drew from one master to the other.</p>
+<p>At 200, <em>Wildflower</em> looks about right to me. At 900, the counter of the <em>e</em> in <em>Honey</em> is getting tight. Keep the weight at 900 and move <strong>Method mix</strong> toward <strong>Bones</strong>. Watch how the counter opens up as FontLab blends in the result it calculated from the skeleton.</p>
+<div class="fl92-clip" id="clip-method-mix" data-duration="29.4">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Extend Lato's weight range with Axial and Bones" poster="/media/fontlab-9-2/method-mix.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558207/blog/video/fontlab-9-2-method-mix-bbca4728c6.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>This Lato has two masters, Regular and Bold. In Change weight, start with Axial. I want Wildflower lighter than Regular. At 900, the e in Honey starts to close up. I’ll blend in Bones to open up the e. Watch the space inside the e. Here’s the label with Method mix at 25%.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558207/blog/video/fontlab-9-2-method-mix-bbca4728c6.mp4" aria-label="Open MP4 — Extend Lato's weight range with Axial and Bones">MP4 · 423 KB</a>
+  </div>
+</div>
+
+<h3 id="the-diagonals-in-a-and-n">The diagonals in A and N<a class="headerlink" href="#the-diagonals-in-a-and-n" title="Permanent link">¶</a></h3>
+<p>A diagonal can be the heaviest stroke in one letter and the lightest in the next. Take the N and the A in <em>NANO</em>.</p>
+<p>In <strong>Change weight</strong>, move <strong>Method mix</strong> to <strong>Bones</strong> and turn on <strong>Use traditional stroke contrast</strong>. As you raise <strong>Contrast</strong>, the diagonal of the N stays heavy while the two uprights get lighter. In the A, it’s the rising diagonal that gets lighter.</p>
+<div class="fl92-clip" id="clip-contrast" data-duration="15.75">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Compare stroke contrast in A and N" poster="/media/fontlab-9-2/contrast.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558207/blog/video/fontlab-9-2-contrast-9f05c77e3e.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>I’ll use traditional contrast on NANO. Compare the diagonals in A and N. The rising stroke of the A gets lighter. In the N, it’s the uprights that get lighter.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558207/blog/video/fontlab-9-2-contrast-9f05c77e3e.mp4" aria-label="Open MP4 — Compare stroke contrast in A and N">MP4 · 169 KB</a>
+  </div>
+</div>
+
+<p>For finer control, switch to <strong>X and Y</strong>. With traditional contrast on, <code>+10</code> in X adds ten units to the falling stroke of the A. Enter <code>-5</code> in Y to take five off the rising stroke.</p>
+<h2 id="back-to-the-serifs-in-wonder">Back to the serifs in Wonder<a class="headerlink" href="#back-to-the-serifs-in-wonder" title="Permanent link">¶</a></h2>
+<p>Select the letters of <em>Wonder</em>, open <strong>Actions &gt; Adjust &gt; Serifs</strong> and leave <strong>Original</strong> selected. Watch the feet of the <em>n</em> as I reduce <strong>Length</strong> from 85 to 75. FontLab takes ten units off each serif, preserving the differences in length between them.</p>
+<div class="fl92-clip" id="clip-adjust-serifs" data-duration="17.6">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Shorten the original serifs in Wonder" poster="/media/fontlab-9-2/adjust-serifs.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558207/blog/video/fontlab-9-2-adjust-serifs-798a712959.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>Select the letters and choose Adjust › Serifs. Leave Original selected and drag Length. Watch both feet of the n move together. I’ll settle on 75, ten units shorter.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558207/blog/video/fontlab-9-2-adjust-serifs-798a712959.mp4" aria-label="Open MP4 — Shorten the original serifs in Wonder">MP4 · 220 KB</a>
+  </div>
+</div>
+
+<p>For the second version of <em>Wonder</em> I gave Noto Sans a little more contrast, chose <strong>Smooth</strong> in the Serifs Action and adjusted <strong>Radius</strong> to round the joins.</p>
+<p>I chose <strong>corners</strong> because I wanted the <em>n</em>, <em>d</em> and <em>r</em> to share a serif. First I’ll show you the two nodes I’m moving at the tip of the serif. Then you’ll see the same edit again in <em>Wonder</em>. Watch the feet of all three letters.</p>
+<div class="fl92-clip" id="clip-corner-serifs" data-duration="28.7">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Add smooth serifs and edit a shared corner" poster="/media/fontlab-9-2/corner-serifs.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558208/blog/video/fontlab-9-2-corner-serifs-b4bbac24e9.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>First I’ll add some contrast to Noto Sans. Add Smooth serifs as corner components. Radius controls the curve of the bracket. Open the corner shared by n, d and r. Select both nodes and drag the tip. Watch the same drag change all three letters.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558208/blog/video/fontlab-9-2-corner-serifs-b4bbac24e9.mp4" aria-label="Open MP4 — Add smooth serifs and edit a shared corner">MP4 · 358 KB</a>
+  </div>
+</div>
+
+<p>Choose <strong>contours</strong> to edit each outline separately, or start with shared corners and <strong>Expand</strong> just the one you want to change. For a different shape, try <strong>Slab</strong> or <strong>Wedge</strong>. A wedge with <strong>Tip thickness</strong> set to zero comes to a point.</p>
+<h2 id="small-caps-for-chapter-two">Small caps for Chapter Two<a class="headerlink" href="#small-caps-for-chapter-two" title="Permanent link">¶</a></h2>
+<p>Scale down a capital H to small-cap height and set it next to the full-size C in <em>Chapter Two</em>. The H will probably look too light. How much weight you need to put back may be quite different in Regular and Bold.</p>
+<p>Select the capitals in the Font window, choose <strong>Font &gt; Add &gt; Small Caps…</strong> and type <em>Chapter Two</em> in the preview. The C and T stay full size. <strong>Auto</strong> estimates the proportions and stroke weights of the small caps from your capitals and font dimensions.</p>
+<div class="fl92-clip" id="clip-small-caps" data-duration="24">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Build small caps for Chapter Two" poster="/media/fontlab-9-2/small-caps.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558208/blog/video/fontlab-9-2-small-caps-4dd773a5c4.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>I’ll start by shrinking the capitals. The small H looks too light next to the C. Select the capitals and choose Add › Small Caps. Type “Chapter Two” in the preview. On the right, Auto restores the weight. If you’ve drawn h.sc, use it as a guide.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558208/blog/video/fontlab-9-2-small-caps-4dd773a5c4.mp4" aria-label="Open MP4 — Build small caps for Chapter Two">MP4 · 296 KB</a>
+  </div>
+</div>
+
+<p>If you’ve drawn <code>h.sc</code>, FontLab can use your own small cap as a guide. It measures the uprights, crossbar, proportions and spacing of the H and suggests settings for the other letters.</p>
+<p>Switch masters in the preview to adjust each one, then choose <strong>Save defaults</strong>. Use <strong>Build in &gt; All masters</strong> to fill in the missing small caps across the family.</p>
+<p>With compatible weight masters, <strong>Create as variable components</strong> keeps the small caps linked to the capitals. You can choose different weights for the X and Y coordinates.</p>
+<h3 id="subscripts-superscripts-and-fractions">Subscripts, superscripts and fractions<a class="headerlink" href="#subscripts-superscripts-and-fractions" title="Permanent link">¶</a></h3>
+<p>Why draw two small versions of the same figure? Compare the 2 in <em>a₂</em> with the one in <em>½</em>. Even if they’re identical in size and weight, the subscript drops below the baseline and the denominator sits on it.</p>
+<p>Select the digits and open <strong>Font &gt; Add</strong>. Use <strong>Subscripts</strong> for <em>a₂</em> and <strong>Superscripts</strong> for <em>x²</em>. For fractions, <strong>Numerators</strong> and <strong>Denominators</strong> start at the same size as the superscripts. The tops of the numerators line up with the capitals. Use <strong>Keep stroke</strong> to adjust how much weight the smaller figures retain.</p>
+<div class="fl92-clip" id="clip-figures" data-duration="25.7">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Make subscripts, superscripts and fractions" poster="/media/fontlab-9-2/figures.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558208/blog/video/fontlab-9-2-figures-3fe5ca2f11.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>Select the digits and open Font › Add. Choose Subscripts for the lower 2. Choose Superscripts for the exponent. Adjust the weight of the 2 with Keep stroke. For fractions, start with Numerators. Choose Denominators for the bottom digits. Only the subscript dips below the baseline.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558208/blog/video/fontlab-9-2-figures-3fe5ca2f11.mp4" aria-label="Open MP4 — Make subscripts, superscripts and fractions">MP4 · 351 KB</a>
+  </div>
+</div>
+
+<p>Once you’ve settled on the proportions, you can enter <code>a.sc</code>, <code>two.sups</code> and <code>three.dnom</code> together in <strong>Build Glyphs</strong>. FontLab uses each master’s settings. To resize drawings you’ve already made, use the <strong>Optical scale</strong> Action.</p>
+<h2 id="filling-gaps-in-the-kerning">Filling gaps in the kerning<a class="headerlink" href="#filling-gaps-in-the-kerning" title="Permanent link">¶</a></h2>
+<p>In <em>LAVA</em> I’ve already kerned <strong>AV</strong> by hand. I’d like FontLab to suggest a value for <strong>VA</strong> and leave <strong>AV</strong> alone.</p>
+<p><strong>Font &gt; Kerning &gt; Autokern</strong> fills in missing pairs in the current master, keeping the values and exceptions you’ve already set. The menu shows which method is active. FontLab checks common Latin, Cyrillic and Greek pairs, including punctuation, and uses your kerning classes.</p>
+<p>If the outlines need to stay apart, turn on <strong>Avoid overlaps</strong> in <strong>Preferences &gt; Spacing</strong> and set <strong>Minimum clearance</strong> in font units. For class pairs, FontLab checks the other class members too.</p>
+<div class="fl92-clip" id="clip-autokern" data-duration="20.45">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Fill missing pairs and filter by script" poster="/media/fontlab-9-2/autokern.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558209/blog/video/fontlab-9-2-autokern-060582dc7e.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>I’ve kerned AV, but VA is still too loose. Choose Font › Kerning › Autokern. VA closes up and my AV stays put. In Superkerning, select Cyrillic. Filter for Auto kerned pairs. Search for “Т *” to see pairs starting with Т.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558209/blog/video/fontlab-9-2-autokern-060582dc7e.mp4" aria-label="Open MP4 — Fill missing pairs and filter by script">MP4 · 289 KB</a>
+  </div>
+</div>
+
+<p>You can review the results a few letters at a time. In <strong>Superkerning</strong>, choose <strong>Cyrillic</strong> and <strong>Auto kerned</strong>, then search for pairs beginning with <strong>Т</strong>. As you correct each pair, it stays in its row until you change the filters or the search.</p>
+<p>A dash marks a pair that hasn’t been kerned yet. A light blue <strong>0</strong> means FontLab has checked the pair and suggests leaving the spacing alone. You can accept that zero just like any other value.</p>
+<h2 id="what-a-comma-can-tell-you-about-a-period">What a comma can tell you about a period<a class="headerlink" href="#what-a-comma-can-tell-you-about-a-period" title="Permanent link">¶</a></h2>
+<p>If I tuck a comma a little farther under a <em>W</em>, I’ll probably want to move a period closer to a <em>V</em> as well. In this face the right sides of the W and V have much the same slope, and the left edges of the two punctuation marks are almost identical.</p>
+<p>FontLab compares both sets of edges before it uses one pair as an example for the other. If too many pairs qualify, raise the <strong>Similarity threshold</strong> in <strong>Preferences &gt; Spacing</strong>.</p>
+<p><strong>Learn from edits</strong> is on by default for Optical and Neural autokerning. Each master keeps its own examples to guide future suggestions. To update existing automatic pairs as well, turn on <strong>Recalculate automatic pairs after edits</strong> in <strong>Preferences &gt; Spacing</strong>. The clip shows my edit to the comma and FontLab’s adjustment to the period one after the other.</p>
+<div class="fl92-clip" id="clip-learn-from-edits" data-duration="18.05">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Kern W with a comma and check V with a period" poster="/media/fontlab-9-2/learn-from-edits.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558211/blog/video/fontlab-9-2-learn-from-edits-3c0466e067.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>W and V have similar right edges. In Spacing, allow automatic pairs to update. I’ll tuck the comma under the W. FontLab moves the period closer to the V. The gray edges mark the old positions.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558211/blog/video/fontlab-9-2-learn-from-edits-3c0466e067.mp4" aria-label="Open MP4 — Kern W with a comma and check V with a period">MP4 · 198 KB</a>
+  </div>
+</div>
+
+<p>If you’ve already kerned part of the font, select a few pairs you’re happy with in <strong>Superkerning</strong> and choose <strong>Learn from Selected Pairs</strong> in the panel menu.</p>
+<h3 id="following-a-change-from-awake-to-lava">Following a change from AWAKE to LAVA<a class="headerlink" href="#following-a-change-from-awake-to-lava" title="Permanent link">¶</a></h3>
+<p>With recalculation on, tighten <strong>WA</strong> in <em>AWAKE</em>. Superkerning briefly shows the other pairs that changed, largest changes first. Hover over a pair to compare the old and new values. Click <strong>VA</strong> and you’re back in <em>LAVA</em>, looking at the pair we left to FontLab.</p>
+<div class="fl92-clip" id="clip-review-kerning" data-duration="23.25">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Follow a correction from AWAKE to LAVA" poster="/media/fontlab-9-2/review-kerning.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558210/blog/video/fontlab-9-2-review-kerning-132306389f.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>I left too much space after W and V. In Superkerning, drag left to tighten WA. The yellow strip shows what else changed. Click VA to check the fit in LAVA. Accept VA to keep it on the next pass. I tightened WA and FontLab adjusted VA.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558210/blog/video/fontlab-9-2-review-kerning-132306389f.mp4" aria-label="Open MP4 — Follow a correction from AWAKE to LAVA">MP4 · 347 KB</a>
+  </div>
+</div>
+
+<p>Automatic values are blue. If the new spacing looks right, choose <strong>Accept Selected Kerning</strong>. The value turns green. FontLab skips accepted and corrected pairs, along with the gray manual values, the next time you autokern a selection.</p>
+<p>A single Undo reverses a correction and all the changes it prompted. To get a fresh suggestion for an accepted pair, select just that pair and press the semicolon key.</p>
+<h2 id="when-av-opens-up-between-masters">When AV opens up between masters<a class="headerlink" href="#when-av-opens-up-between-masters" title="Permanent link">¶</a></h2>
+<p>In this font <strong>AV</strong> looks right in both masters, at 400 and 900, but opens up too much halfway between them. I’d like to tighten just that pair at 650 without adding a master there.</p>
+<p>FontLab 9.2 uses AFDKO 5.0.1 to compile a rule like this one in the <code>kern</code> feature.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>pos A V (-40 wght=650u:-80 wght=900u:-60);
+</span></code></pre></div>
+<p>The adjustment is −40 units at the default weight of 400, −80 at 650 and −60 at 900. Compile the feature and compare the three settings. The gray edge in the close-up shows where the V used to be.</p>
+<div class="fl92-clip" id="clip-variable-kerning" data-duration="20.8">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Tighten AV between weight masters" poster="/media/fontlab-9-2/variable-kerning.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558211/blog/video/fontlab-9-2-variable-kerning-273a190779.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>AV looks right at 400 and 900. At 650 the gap is too wide. I’ll set AV to −80 at weight 650. Compile the rule and watch the V. The gray edge marks the old position. The spacing at 400 and 900 stays the same.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558211/blog/video/fontlab-9-2-variable-kerning-273a190779.mp4" aria-label="Open MP4 — Tighten AV between weight masters">MP4 · 272 KB</a>
+  </div>
+</div>
+
+<p>You can vary mark positions and cursive joins in much the same way. Variable TrueType and CFF2 fonts carry those adjustments through to export. Static instances get the values for their location.</p>
+<h2 id="two-ligatures-in-one-word">Two ligatures in one word<a class="headerlink" href="#two-ligatures-in-one-word" title="Permanent link">¶</a></h2>
+<p>Type <em>first</em> with standard ligatures on. In our example the <em>fi</em> joins and the <em>st</em> stays separate, even though the font contains both ligatures.</p>
+<p>When you choose <strong>Add Auto Features</strong> in the Features panel, FontLab puts <code>f_i</code> in Standard Ligatures (<code>liga</code>) and <code>s_t</code> in Discretionary Ligatures (<code>dlig</code>). Turn on <strong>Preview rule</strong> in the panel menu and click in either substitution. Below the code you’ll see the glyphs going into the rule and the result. If the rule uses a class, click a blue glyph to try another member.</p>
+<div class="fl92-clip" id="clip-preview-rules" data-duration="22.35">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Preview the fi and st ligature rules" poster="/media/fontlab-9-2/preview-rules.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558212/blog/video/fontlab-9-2-preview-rules-dd88be55c9.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>I drew both ligatures, so why does only fi join? In Features, choose Add Auto Features. Turn on Preview rule and click in the fi rule. FontLab put fi in liga. The st rule is in dlig. Turn on dlig and st joins too.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558212/blog/video/fontlab-9-2-preview-rules-dd88be55c9.mp4" aria-label="Open MP4 — Preview the fi and st ligature rules">MP4 · 369 KB</a>
+  </div>
+</div>
+
+<p>For this display face I’d like both ligatures on by default. Rename the glyph to <code>s_t.liga</code>, choose <strong>Update Auto Features</strong> and compile. Leave only standard ligatures on and try <em>The first edition sold out last August.</em> The <em>st</em> should now join in <em>first</em>, <em>last</em> and <em>August</em>.</p>
+<div class="fl92-clip" id="clip-standard-ligature" data-duration="18.75">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Make st a standard ligature" poster="/media/fontlab-9-2/standard-ligature.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558213/blog/video/fontlab-9-2-standard-ligature-23286281f1.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>I want st to join without turning on dlig. Rename the glyph s_t.liga. Choose Update Auto Features. Both substitutions are now in liga. After compiling, liga alone gives me both.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558213/blog/video/fontlab-9-2-standard-ligature-23286281f1.mp4" aria-label="Open MP4 — Make st a standard ligature">MP4 · 240 KB</a>
+  </div>
+</div>
+
+<p>If you’re starting with a glyph and wondering how to type it, right-click it in the Font window and choose <strong>OpenType Features…</strong>. The dialog shows the text to enter and the features to apply. For <code>f_i.ss01</code> you may need <strong>Standard Ligatures</strong> followed by <strong>Stylistic Set 1</strong>.</p>
+<p>To review proposed rules for the whole font, choose <strong>Add &gt; Review feature suggestions…</strong> in the Features panel. FontLab can also generate Arabic joining forms and lam–alef ligatures, Devanagari half forms and reph, and Bengali conjuncts.</p>
+<h2 id="one-class-two-rules-and-a-comment">One class, two rules and a comment<a class="headerlink" href="#one-class-two-rules-and-a-comment" title="Permanent link">¶</a></h2>
+<p>I’d like to rename the class containing <em>e</em> and <em>o</em> from <code>@Round</code> to <code>@RoundLC</code> and reserve <code>@Round</code> for capitals. The old name appears four times. Only three of them should change.</p>
+<p>Right-click <code>@Round</code>, choose <strong>Rename Class…</strong> and enter <code>@RoundLC</code>. FontLab updates the definition and the two rules that use it, leaving the comment alone.</p>
+<div class="fl92-clip" id="clip-rename-class" data-duration="17.4">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Rename a class and update both rules" poster="/media/fontlab-9-2/rename-class.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558213/blog/video/fontlab-9-2-rename-class-923a5432c5.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>I want to keep @Round for capitals. Right-click the name and choose Rename Class. I’ll call this class @RoundLC. Check the count before clicking Rename. Only the comment still says @Round.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558213/blog/video/fontlab-9-2-rename-class-923a5432c5.mp4" aria-label="Open MP4 — Rename a class and update both rules">MP4 · 263 KB</a>
+  </div>
+</div>
+
+<p><strong>Rename Lookup…</strong> works the same way. For a wider search, <strong>Find &amp; Replace</strong> can cover the current feature or <strong>All OpenType</strong>, including the Prefix, classes and visual lookups.</p>
+<p>Before you change a shared lookup, click <strong>Used by</strong> in the Lookups panel to see where else it applies. If just one contextual rule needs a different result, you can duplicate the lookup for that one use.</p>
+<p>Pin a few examples in the <strong>lookup debugger</strong>, make your edit and click <strong>Run all</strong>. You can see which glyphs changed, which moved and which rules no longer match.</p>
+<h2 id="where-does-the-accent-go-on-an-l">Where does the accent go on an L?<a class="headerlink" href="#where-does-the-accent-go-on-an-l" title="Permanent link">¶</a></h2>
+<p>Center the acute over the full width of a capital L and it hangs over empty space. In Slovak <em>Ĺ</em> the acute belongs over the upright. In Latvian <em>Ļ</em> the comma below sits closer to the middle of the foot.</p>
+<p>On an L with no anchors, choose <strong>Glyph &gt; Add Anchor</strong> twice. Compare the positions FontLab chose for the top and bottom anchors.</p>
+<div class="fl92-clip" id="clip-anchors" data-duration="25.85">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Place accents above and below L" poster="/media/fontlab-9-2/anchors.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558215/blog/video/fontlab-9-2-anchors-e68bfb48e8.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>Center the acute on L and it hangs in midair. It belongs over the upright. On the L, choose Glyph › Add Anchor. Use Add Anchor again for the mark below. For a selection, use Add default anchors. The comma sits closer to the middle of the foot.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558215/blog/video/fontlab-9-2-anchors-e68bfb48e8.mp4" aria-label="Open MP4 — Place accents above and below L">MP4 · 216 KB</a>
+  </div>
+</div>
+
+<p>Use <strong>Add default anchors</strong> in Actions to fill in missing anchors across a selection. FontLab keeps the ones you’ve already adjusted.</p>
+<h2 id="a-separate-mask-for-each-master">A separate mask for each master<a class="headerlink" href="#a-separate-mask-for-each-master" title="Permanent link">¶</a></h2>
+<p>When I redraw the shoulder of an <em>n</em> in Bold, I want to compare it with the previous Bold. When I switch back to Regular, I want the previous Regular.</p>
+<p>Each layer can now hold its own mask. Before you start, choose <strong>Tools &gt; Mask &gt; Copy to Mask</strong> in Regular, then do the same in Bold. The teal lines in the clip show the two saved outlines as I narrow one master and widen the other.</p>
+<div class="fl92-clip" id="clip-layer-masks" data-duration="21.2">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Keep a separate mask for each master" poster="/media/fontlab-9-2/layer-masks.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558214/blog/video/fontlab-9-2-layer-masks-1704b3238b.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>In Regular, choose Copy to Mask. Turn on Mask to see the saved outline. I’ll narrow the n in Regular. In Bold, make a separate copy. This time I’ll make the n wider. Each teal outline belongs to its own master.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558214/blog/video/fontlab-9-2-layer-masks-1704b3238b.mp4" aria-label="Open MP4 — Keep a separate mask for each master">MP4 · 280 KB</a>
+  </div>
+</div>
+
+<p>To check a named layer across the font, select it in <strong>Layers &amp; Masters</strong> and look at the Font window. A blank cell shows where that layer is missing.</p>
+<h2 id="how-do-you-draw-a-blur">How do you draw a blur?<a class="headerlink" href="#how-do-you-draw-a-blur" title="Permanent link">¶</a></h2>
+<p>Zoom in on the edge of the G in <em>Glow</em>. What looks like a soft gray edge at reading size turns out to be a pattern of tiny dots. Each dot has an outline you can edit.</p>
+<p>In <strong>Actions</strong>, switch <strong>Effects</strong> to icon view. The thumbnails use a glyph from your selection and update as you change the settings. Try the new shading options in <strong>Shadow</strong> first. Lower the opacity, increase the blur, then compare strokes with halftone dots. <strong>Gaussian Blur</strong> applies the same idea to the letter itself.</p>
+<div class="fl92-clip" id="clip-soft-edges" data-duration="26.1">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Adjust a shadow and edit the dots in a blur" poster="/media/fontlab-9-2/soft-edges.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558215/blog/video/fontlab-9-2-soft-edges-7929e87aa7.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>In Effects, switch to icon view and pick Shadow. Lower the opacity, then soften the edge. Try halftone dots in place of strokes. I’ll use Gaussian Blur on the letters. Compare square dots with round ones. Each dot has an outline you can edit.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558215/blog/video/fontlab-9-2-soft-edges-7929e87aa7.mp4" aria-label="Open MP4 — Adjust a shadow and edit the dots in a blur">MP4 · 808 KB</a>
+  </div>
+</div>
+
+<h3 id="a-second-color-for-the-sides">A second color for the sides<a class="headerlink" href="#a-second-color-for-the-sides" title="Permanent link">¶</a></h3>
+<p>In <strong>3D Extrude</strong>, compare the six ways of drawing the sides of the letters in <em>Light</em>. Drag the light around and watch how the shading changes inside the <em>g</em>.</p>
+<p>If you’d like the face and the sides to have different colors, keep a copy of the original font. Choose <strong>Font &gt; Overlay Fonts</strong>, place the original over the extruded copy, assign a color to each layer and enable <strong>COLR</strong> on export.</p>
+<div class="fl92-clip" id="clip-extrude" data-duration="37.45">
+  <video controls="" playsinline="" preload="none" width="640" height="360" aria-label="Compare 3D shading and overlay two colors" poster="/media/fontlab-9-2/extrude.jpg" src="https://res.cloudinary.com/fontlab/video/upload/v1798558216/blog/video/fontlab-9-2-extrude-6b57db0766.mp4"></video>
+  <div class="fl92-info">
+    <details><summary>Transcript</summary><p>Choose 3D Extrude for the word “Light”. Here are the six ways to draw the sides. I’ll move the light around the word. Now watch the inside of the g. For two colors, use Font › Overlay Fonts. Put the orange face over the blue sides. I’ll type “Daylight” in the exported color font. Replace “Day” with “Moon”.</p></details>
+    <a href="https://res.cloudinary.com/fontlab/video/upload/v1798558216/blog/video/fontlab-9-2-extrude-6b57db0766.mp4" aria-label="Open MP4 — Compare 3D shading and overlay two colors">MP4 · 981 KB</a>
+  </div>
+</div>
+
+<p>At the end of the clip I type <em>Daylight</em> in the exported font, select <em>Day</em> and replace it with <em>Moon</em>. The new letters pick up the same two colors.</p>
+<h2 id="a-few-more-changes">A few more changes<a class="headerlink" href="#a-few-more-changes" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Drawing.</strong> Right-click a stem with the Stem tool to set its width, save it as a standard stem or add a PostScript hint to a horizontal or vertical stem. You can also select individual corner or cap components and <strong>Expand</strong> just those into outlines.</li>
+<li><strong>TrueType hinting.</strong> With <strong>Diagonal Link</strong>, click above or below the crossbar of an A to hint the entire diagonal. <strong>Append Hints</strong> fills in missing hints and keeps the ones you’ve already made.</li>
+<li><strong>Proofing.</strong> Calibrate each display with a ruler in <strong>Preferences &gt; Distances</strong>, then choose <strong>Actual Text Size</strong> in the Glyph window. In Notepad, pin one line to Regular and set another to <strong>Current location</strong> to compare them as you move a variation slider.</li>
+<li><strong>Automation.</strong> Python scripts and assistants connected through MCP can change weight, add serifs and edit a layer’s mask or Bones independently of its outline.</li>
+</ul>
+<p><a href="https://www.fontlab.com/font-editor/fontlab-9/">FontLab 9</a> · <a href="https://help.fontlab.com/fontlab/9/">FontLab 9 user manual</a></p>
+
+
+  
+
+
+
+
+  
+
+
+
+      
+    </article>
+  </div>
+
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+          <div class="md-top" data-md-component="top" hidden="">
+  <div class="md-top__center">
+    <button type="button" class="md-top__button md-top__button--main" data-md-action="top">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+      <span>Back to top</span>
+    </button>
+    
+      
+      
+        
+      
+      <label class="md-top__button md-top__side md-top__side--nav" for="__drawer" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2m0 14H9V6h11Z"></path></svg>
+      </label>
+    
+    
+      
+      
+      <label class="md-top__button md-top__side md-top__side--toc" for="__toc">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2m-5 14H4V6h11Z"></path></svg>
+      </label>
+    
+  </div>
+</div>
+      </main>
+      
+  
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2013–2027 Fontlab Ltd.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+  <section class="fl-footer-cta" aria-label="FontLab links">
+    <div class="fl-footer-cta__grid">
+      <article class="fl-footer-cta__panel fl-footer-cta__panel--buy">
+        <h2 class="fl-footer-cta__title">Buy FontLab</h2>
+        <p class="fl-footer-cta__copy">
+          Get the professional font editor for drawing, spacing, kerning,
+          OpenType production, color fonts, and variable fonts.
+        </p>
+        <p class="fl-footer-cta__button-row">
+          <a class="fl-footer-cta__button fl-footer-cta__button--light" href="https://www.fontlab.com/buy/">Buy now</a>
+        </p>
+        <a class="fl-footer-cta__fineprint" href="https://www.fontlab.com/buy/">FontLab licenses, upgrades, and bundles</a>
+      </article>
+
+      <article class="fl-footer-cta__panel fl-footer-cta__panel--learn">
+        <h2 class="fl-footer-cta__title">Explore FontLab</h2>
+        <p class="fl-footer-cta__copy">
+          Learn what FontLab can do for type design, variable workflows,
+          color fonts, scripting, import, export, and production.
+        </p>
+        <p class="fl-footer-cta__button-row">
+          <a class="fl-footer-cta__button fl-footer-cta__button--light" href="https://www.fontlab.com/">Learn more</a>
+        </p>
+        <a class="fl-footer-cta__fineprint" href="https://www.fontlab.com/">Products, features, examples, and updates</a>
+      </article>
+
+      <article class="fl-footer-cta__panel fl-footer-cta__panel--talk">
+        <h2 class="fl-footer-cta__title">Questions first?</h2>
+        <p class="fl-footer-cta__copy">
+          Tell us what you are making, what you need to solve, or what you
+          need to know before choosing a FontLab tool.
+        </p>
+        <p class="fl-footer-cta__button-row">
+          <a class="fl-footer-cta__button fl-footer-cta__button--dark" href="https://www.fontlab.com/contact/">Let's talk</a>
+        </p>
+        <a class="fl-footer-cta__fineprint fl-footer-cta__fineprint--dark" href="https://www.fontlab.com/contact/">Sales and support contact options</a>
+      </article>
+    </div>
+  </section>
+  <fontlab-footer mode="dark"></fontlab-footer>
+
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.path", "navigation.top", "navigation.indexes", "toc.follow", "content.code.copy"], "search": "../../../../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.af6d90d5.min.js"></script>
+      
+        <script src="https://i.fontlab.com/fltheme26/1.0.0/basecoat.js"></script>
+      
+        <script src="https://i.fontlab.com/fltheme26/1.0.0/theme.js"></script>
+      
+        <script src="../../../../js/illu-link.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+</script></body></html>
