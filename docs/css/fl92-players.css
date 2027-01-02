@@ -1,0 +1,89 @@
+/* this_file: src_docs/md/css/fl92-players.css */
+.fl92-assets { display: none; }
+.md-typeset .fl92-clip {
+  width: 100%;
+  max-width: 640px;
+  margin: 1.6em auto 2em;
+  --fl92-rule: #d7dede;
+  --fl92-teal: #007373;
+}
+.fl92-clip video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: white;
+  border: 1px solid var(--fl92-rule);
+}
+.fl92-clip video:not([controls]) {
+  border-bottom: 0;
+  cursor: pointer;
+}
+.fl92-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px 0 4px;
+  background: white;
+  color: #465858;
+  border: 1px solid var(--fl92-rule);
+  border-top: 0;
+  font: 14px/1.2 Menlo, Consolas, monospace;
+}
+.fl92-controls button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+  color: var(--fl92-teal);
+}
+.fl92-controls input[type="range"] {
+  flex: 1;
+  width: auto;
+  min-width: 0;
+  height: 36px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: var(--fl92-teal);
+}
+.fl92-controls :focus-visible { outline: 2px solid var(--fl92-teal); }
+.md-typeset .fl92-info {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  align-items: start;
+  gap: 12px;
+  margin-top: 8px;
+  font-size: 15px;
+}
+.md-typeset .fl92-info > a {
+  line-height: 1.6;
+  font-variant-numeric: tabular-nums;
+}
+.md-typeset .fl92-info details {
+  /* The shared theme indents details as a callout. Keep the two links level. */
+  margin: 0 !important;
+  padding: 0 !important;
+  color: inherit !important;
+  line-height: 1.6;
+  border: none;
+  background: none;
+  box-shadow: none;
+  font-size: inherit;
+}
+.md-typeset .fl92-info details > summary {
+  display: list-item;
+  width: fit-content;
+  margin: 0;
+  padding: 0 !important;
+  color: var(--md-typeset-a-color);
+  line-height: 1.6;
+  background: none;
+  border: none;
+  font-size: inherit;
+  font-weight: normal;
+  cursor: pointer;
+}
+.md-typeset .fl92-info details > summary::before,
+.md-typeset .fl92-info details > summary::after { display: none; }
+.md-typeset .fl92-info details p { margin: .5em 0; font-size: 16px; }

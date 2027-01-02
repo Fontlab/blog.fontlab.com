@@ -4,7 +4,7 @@ site_name: FontLab Blog
 site_description: News, technical writing, and updates from FontLab.
 site_url: https://blog.fontlab.com/
 site_author: Fontlab Ltd.
-copyright: Copyright © 2013–2026 Fontlab Ltd.
+copyright: Copyright © 2013–2027 Fontlab Ltd.
 
 # Source Markdown lives in src_docs/md/; built HTML lands in docs/
 # Paths are resolved relative to this mkdocs.yml file.

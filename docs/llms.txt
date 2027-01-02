@@ -150,4 +150,5 @@ News, technical writing, and product updates from FontLab.
 - [FontLab Pad 2.1: free typesetting app that lets you use every font and every glyph](https://blog.fontlab.com/2026/10/02/fontlab-pad-2-1/index.md)
 - [Introducing FontLab 9](https://blog.fontlab.com/2026/11/05/fontlab-9/index.md)
 - [End-of-2026 FontLab 9 sale](https://blog.fontlab.com/2026/12/15/fontlab-9-sale/index.md)
+- [What’s new in FontLab 9.2](https://blog.fontlab.com/2026/12/28/fontlab-9-2/index.md)
 

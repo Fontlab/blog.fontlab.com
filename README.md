@@ -425,7 +425,7 @@ repositories and assets used as context, tooling, and source material.
 
 ## License
 
-MIT — Copyright 2026 Fontlab Ltd.
+MIT — Copyright 2027 Fontlab Ltd.
 
 <!-- shared-theme-integration:start -->
 ## Shared FontLab theme integration
